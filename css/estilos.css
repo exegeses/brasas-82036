@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Milonga&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+/* reseteo */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #1F1F23;
+    color: #fff;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+/* elemento header */
+header{
+    height: 96px;
+    background-color: #1F1C1B;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    /* barra de navegación */
+    header nav a{
+        margin: 12px;
+        color: white;
+        font-size: 20px;
+        text-decoration: none;
+    }
+
+/* Botón reservar */
+#reservar{
+    padding: 12px 28px;
+    color: #1F1C1B;
+    font-size: 20px;
+    background-color: #F6CE77;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* main content */
+
+/* hero section */
+#hero{
+    height: 768px;
+    background-image: url(../imgs/hero-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    #hero article h1{
+        font-size: 96px;
+        font-weight: 400;
+        text-align: center;
+    }
+    #hero article h2{
+        margin-top: 16px;
+        margin-bottom: 32px;
+        font-size: 32px;
+        font-weight: 400;
+        text-align: center;
+        color: #F6CE77;
+    }
+    #hero article p{
+        font-size: 48px;
+        text-align: center;
+    }
+
+        #hero article p span{
+            color: #C37A6F;
+        }
+
+/* separador */        
+    #separador{
+        height: 240px;
+        background-color: #272727;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+        #separador p{
+            width: 800px;
+            margin-top: 24px;
+            color: #F6CE77;
+            font-family: "Milonga", serif;
+            font-size: 32px;
+            text-align: center;
+        }
+
+/* sección platos */
+#platos{
+    width: 1280px;
+    height: 472px;
+    margin: 64px auto;
+    display: flex;
+    justify-content: space-between;
+}
+    #platos article{
+        width: 400px;
+        height: 472px;
+        padding: 24px 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+    }
+        #p-asado{
+            background-image: url(../imgs/bg-asado.jpg);
+            transition: 500ms;
+        }
+        #p-asado:hover{
+            background-image: url(../imgs/bg-asado-2.jpg);
+        }
+        #p-empanadas{
+            background-image: url(../imgs/bg-empanadas.jpg);
+            transition: 500ms;
+        }
+        #p-empanadas:hover{
+            background-image: url(../imgs/bg-empanadas-2.jpg);
+        }
+        #p-ddl{
+            background-image: url(../imgs/bg-ddl.jpg);
+            transition: 500ms;
+        }
+        #p-ddl:hover{
+            background-image: url(../imgs/bg-ddl-2.jpg);
+        }
+
+        #platos h2{
+            margin-bottom: 12px;
+            color: #F6CE77;
+            font-size: 32px;
+            font-weight: 400;
+        }
+
+/* footer */
+footer{
+    height: 256px;
+    background-color: #1F1C1B;
+
+    display: flex;
+    justify-content: center;
+}
+    footer article{
+        width: 400px;
+        height: 256px;
+        margin: 0 20px;
+        padding: 0 32px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+        footer article div{
+            margin-top: 16px;
+        }
+            footer article div a{
+                margin-right: 32px;
+            }
+        
+        footer article p{
+            margin-top: 16px;
+        }
